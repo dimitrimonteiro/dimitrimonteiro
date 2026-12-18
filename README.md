@@ -13,6 +13,7 @@ Most of my production work lives in private repositories, so the public projects
 ## Selected work
 
 - **[ClinicFlow API](https://github.com/dimitrimonteiro/clinicflow-api)** — Multi-tenant clinic appointment scheduling API (Java 21, Spring Boot 3, PostgreSQL) with JWT auth, tenant isolation proven by tests, and double-booking prevention enforced in the database. Integration tests run against real PostgreSQL via Testcontainers, with CI on every push.
+- **[Disbursement Ledger API](https://github.com/dimitrimonteiro/disbursement-ledger-api)** — Public disbursement workflow API (Java 21, Spring Boot 3, PostgreSQL) with segregation of duties and a double-entry ledger enforced by PostgreSQL constraints, plus an append-only audit trail proven by Testcontainers integration tests.
 - **[FinanZas](https://github.com/dimitrimonteiro/finanZas)** — Personal finance manager built end to end: [Spring Boot API](https://github.com/dimitrimonteiro/finanZas-backend), [React dashboard](https://github.com/dimitrimonteiro/finanZas-frontend), and a WhatsApp bot for registering expenses in natural language, with budget insights and CSV import/export.
 
 ## Stack
